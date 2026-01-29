@@ -1,4 +1,4 @@
-<?php
+git<?php
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
@@ -11,8 +11,7 @@ class OddsChecker {
         if ( empty( $url ) ) {
             return [];
         }
-
-        // Connectivity check (real scraping blocked by JS)
+        //hi
         wp_remote_get( $url, [
             'timeout' => 10,
             'headers' => [
